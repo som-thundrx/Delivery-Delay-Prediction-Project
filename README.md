@@ -1,10 +1,7 @@
-# Late Delivery Risk Prediction
+# Delivery Delay Prediction
 
 Dataset used: 
 https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis/data
-
-PowerBI Dashboard:
-https://github.com/PolinaBurova/Supply-Chain-Performance-Dashboard
 
 ## Summary
 
